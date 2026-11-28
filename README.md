@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hey there! 👋
 
-<!--
-**aayushyadhav49-hub/aayushyadhav49-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer and builder based in India, with a Bachelor of Computer Applications (BCA) background.
 
-Here are some ideas to get you started:
+I love turning ideas into working web apps, creative concepts, and clean code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If an idea pops into my head, I enjoy exploring it, prototyping fast, and building it out.
+
+My main tech stack and interests include **Java**, **React**, and **Vite**, alongside core CS areas like operating systems and networking. My go-to creative and development tools include **Lovable.dev** and **Gemini**.
+
+I'm actively building web projects and exploring visual and interactive concepts—from modern frontend apps to community space designs.
+
+**Fun Facts:**
+* I enjoy playing and re-stringing my guitar
+* Cricket is a big passion—whether it's gully cricket vibes, stadium concepts, or creative themes
+* I love diving into creative storytelling, visual art concepts, and pop culture
+
+
